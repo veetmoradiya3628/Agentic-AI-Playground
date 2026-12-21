@@ -16,6 +16,7 @@ dependencies = [
     "langchain-core>=1.9.5",
     "langchain-google-genai>=4.4.3",
     "langchain-google-vertexai>=3.3.0",
+    "langchain-text-splitters>=1.2.0",
     "pymupdf>=2.3",
     "pypdf>=7.4.2",
     "python-dotenv>=1.2.4",

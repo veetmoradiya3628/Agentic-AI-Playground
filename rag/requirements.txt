@@ -9,3 +9,4 @@ chromadb
 python-dotenv
 langchain-google-genai
 langchain-google-vertexai
+langchain-text-splitters
