@@ -6,3 +6,6 @@ pymupdf
 sentence-transformers
 faiss-cpu
 chromadb
+python-dotenv
+langchain-google-genai
+langchain-google-vertexai
