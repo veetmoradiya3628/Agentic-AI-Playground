@@ -1,3 +1,4 @@
+google-genai<3
 langchain
 langchain-core
 langchain-community
@@ -10,3 +11,4 @@ python-dotenv
 langchain-google-genai
 langchain-google-vertexai
 langchain-text-splitters
+pageindex>=0.8.13
