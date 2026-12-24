@@ -17,6 +17,13 @@ Vectorless RAG
         - Explainability is required
         - Chunking destroys meaning
 Deep Agents
+    - Agent - shallow agent
+    - Deep Agent vs. ReAct Agent
+    - Deep research in ChatGPT, Claude, Manus AI
+    - Planning tool
+    - SubAgents
+    - System prompt
+    - File system - persistent memory
 Guardrails
 LLM Evaluation
 LLM Gateways

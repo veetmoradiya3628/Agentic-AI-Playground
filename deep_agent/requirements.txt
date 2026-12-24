@@ -1,0 +1,8 @@
+deepagents
+langchain
+langchain
+ipykernel
+python-dotenv
+langchain-google-genai
+langchain-google-vertexai
+tavily-python
